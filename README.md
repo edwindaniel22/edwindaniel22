@@ -1,16 +1,19 @@
-## Hi there 👋
+# Edwin Daniel
 
-<!--
-**edwindaniel22/edwindaniel22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product and engineering leader working on digital trust: identity, fraud and financial crime, payments, and the security of AI systems. Currently Product and Engineering Lead at Qoralia. Previously software engineering and trust and safety at Google, and product management at Celonis.
 
-Here are some ideas to get you started:
+One thread runs through my work across six employers and four industries: who or what is allowed to act, on whose behalf, under what authority, and what record survives the decision.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I focus on
+- Identity and access (IAM, OAuth, OIDC, SAML, authentication and authorization)
+- Fraud, risk and financial crime (KYC, AML, risk operations)
+- Payments and money movement
+- Machine and agent identity, non-human identity and secrets governance
+- AI governance, trust, and AI security
+
+### Selected open-source work
+- Merged contributions to Chromium's privacy and permissions surface during the third-party cookie phase-out. See [chromium-contributions](https://github.com/edwindaniel22/chromium-contributions).
+- Every change is public and reviewable in [my Chromium Gerrit dashboard](https://chromium-review.googlesource.com/q/owner:edwindaniel@google.com).
+
+### Elsewhere
+- LinkedIn: https://www.linkedin.com/in/edwinedem/
